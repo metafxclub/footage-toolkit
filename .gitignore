@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+footage-output/
+results.json
+*.search.json
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
