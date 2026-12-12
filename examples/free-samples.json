@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "query": "Example vertical B-roll from official Pexels downloads",
+  "providers": ["pexels"],
+  "warnings": [],
+  "results": [
+    {
+      "id": "pexels:34555292",
+      "provider": "pexels",
+      "title": "Video Editing Process in a Closet Workspace",
+      "author": "khezez",
+      "sourceUrl": "https://www.pexels.com/video/video-editing-process-in-a-closet-workspace-34555292/",
+      "downloadUrl": "https://www.pexels.com/download/video/34555292/",
+      "duration": 6.24,
+      "width": 2160,
+      "height": 3840,
+      "orientation": "portrait",
+      "kind": "footage",
+      "credit": "khezez · Pexels"
+    },
+    {
+      "id": "pexels:40839098",
+      "provider": "pexels",
+      "title": "Bangkok Night Traffic",
+      "author": "Noom Lion",
+      "sourceUrl": "https://www.pexels.com/fr-fr/video/circulation-nocturne-dense-dans-les-rues-de-bangkok-40839098/",
+      "downloadUrl": "https://www.pexels.com/fr-fr/download/video/40839098/",
+      "duration": 5.233,
+      "width": 2160,
+      "height": 3840,
+      "orientation": "portrait",
+      "kind": "footage",
+      "credit": "Noom Lion · Pexels"
+    }
+  ]
+}
