@@ -1,0 +1,9 @@
+{
+  "name": "footage-toolkit",
+  "version": "1.0.0",
+  "description": "Search for stock footage and save selected files with their sources.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
